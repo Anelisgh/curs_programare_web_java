@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS ticket (
+  id BIGINT AUTO_INCREMENT PRIMARY KEY,
+  event_title VARCHAR(200) NOT NULL,
+  type VARCHAR(50) NOT NULL,
+  event_date DATE NOT NULL,
+  event_venue VARCHAR(200) NOT NULL,
+  price DOUBLE NOT NULL
+);
